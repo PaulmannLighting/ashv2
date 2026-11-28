@@ -4,7 +4,7 @@ version = 4
 
 [[package]]
 name = "ashv2"
-version = "20.0.0"
+version = "21.0.0"
 dependencies = [
  "bitflags",
  "bytes",
@@ -129,9 +129,9 @@ dependencies = [
 
 [[package]]
 name = "ezsp"
-version = "22.0.0"
+version = "23.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "90eca46891cb38b23c2193569afcda709dbd77d422b94394865cceef86795f12"
+checksum = "98adab0b43171d6281fcc0719c15e5d748301a075cf13a938b48bc62852b3137"
 dependencies = [
  "bitflags",
  "const_env",

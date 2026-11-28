@@ -117,8 +117,11 @@ Enable the `ezsp` feature to get typed EZSP adapters:
 
 ```toml
 [dependencies]
-ashv2 = { version = "20", features = ["ezsp"] }
+ashv2 = { version = "21", features = ["ezsp"] }
 ```
+
+ASHv2 21 implements the EZSP 23 transport traits. If your application depends on `ezsp`
+directly, use version `23` as well.
 
 With the feature enabled:
 
