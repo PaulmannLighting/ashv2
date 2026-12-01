@@ -9,8 +9,8 @@ user-login = "cuviper"
 user-name = "Josh Stone"
 
 [[publisher.ezsp]]
-version = "23.0.0"
-when = "2026-11-28"
+version = "24.0.0"
+when = "2026-12-01"
 user-id = 290593
 user-login = "neumann-paulmann"
 user-name = "Richard Neumann"

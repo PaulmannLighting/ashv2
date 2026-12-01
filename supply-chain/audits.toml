@@ -109,6 +109,12 @@ criteria = "safe-to-deploy"
 delta = "20.0.0 -> 21.0.0"
 notes = "AI-assisted review against the published ashv2 20.0.0 crate. The Rust sources are identical, and the transport continues to use caller-provided I/O. The manifest and lockfile update the optional EZSP dependency to 23.0.0, so the public adapters implement the EZSP 23 transport traits. The README records this compatibility requirement. The dependency graph retains the same transitive package versions, and EZSP 23.0.0 is covered by the existing trusted-publisher policy."
 
+[[audits.ashv2]]
+who = "OpenAI Codex (AI-assisted)"
+criteria = "safe-to-deploy"
+delta = "21.0.0 -> 22.0.0"
+notes = "AI-assisted review against the published ashv2 21.0.0 crate. The Rust sources are identical, and the transport still uses caller-provided I/O. The optional dependency moves to EZSP 24.0.0, whose transport traits are part of the public adapter API. The README documents the matching major version, and the lockfile retains the same transitive package versions. The release adds no build script or ambient capabilities to ashv2. EZSP 24.0.0 is covered by the existing trusted-publisher policy."
+
 [[audits.async-serialport]]
 who = "Richard Neumann <neumann@paulmann.de>"
 criteria = "safe-to-deploy"
